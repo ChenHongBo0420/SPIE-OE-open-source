@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated Optical Engineering paper."
+title: "Code for: Waveshaper-free weight programming for IM/DD photonic convolution using a nonflat multiwavelength spectral library"
+authors:
+  - family-names: Chen
+    given-names: Hongbo
+doi: 10.1117/1.OE.65.6.068105
+url: "https://doi.org/10.1117/1.OE.65.6.068105"
+date-released: 2026-06-12
+license: MIT
+preferred-citation:
+  type: article
+  title: "Waveshaper-free weight programming for IM/DD photonic convolution using a nonflat multiwavelength spectral library"
+  authors:
+    - family-names: Chen
+      given-names: Hongbo
+  journal: "Optical Engineering"
+  volume: "65"
+  issue: "06"
+  year: 2026
+  doi: 10.1117/1.OE.65.6.068105
